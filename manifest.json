@@ -1,0 +1,9 @@
+{
+  "name": "Rewards - Katseye Trivia",
+  "package": "fun_rewards_addon",
+  "author": "Learning Specialist",
+  "version": "1.0.0",
+  "description": "Displays tween-appropriate trivia reward cards based on daily and weekly study milestones with anti-gaming measures",
+  "homepage": "",
+  "conflicts": []
+}

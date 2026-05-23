@@ -1,0 +1,31 @@
+{
+  "enable_rewards": true,
+  "enable_rating_rewards": true,
+  "daily_milestones": [10, 25, 50],
+  "weekly_milestones": [50, 150, 300],
+  "min_accuracy_for_reward": 75,
+  "high_accuracy_threshold": 90,
+  "streak_bonus_enabled": true,
+  "reward_deck_name": "Reward Trivia",
+  "show_animations": true,
+  "debug_mode": false,
+  "rating_reward_types": {
+    "hard_conquered": true,
+    "consistency_streak": true,
+    "accuracy_improvement": true,
+    "hard_material": true,
+    "mastery_review": true
+  },
+  "rating_thresholds": {
+    "consistency_streak_length": 5,
+    "hard_card_count": 3,
+    "accuracy_threshold": 75,
+    "accuracy_improvement_min_percent": 5,
+    "mastery_easy_count": 3
+  },
+  "frequency_limits": {
+    "max_consistency_rewards_per_session": 2,
+    "max_mastery_rewards_per_week": 3,
+    "accuracy_improvement_once_per_week": true
+  }
+}
